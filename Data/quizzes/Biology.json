@@ -1,0 +1,346 @@
+﻿{
+  "Name": "Biology",
+  "Questions": [
+    {
+      "Text": "Який орган качає кров?",
+      "Answers": [
+        {
+          "Text": "Серце",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Легені",
+          "IsCorrect": false
+        },
+        {
+          "Text": "Печінка",
+          "IsCorrect": false
+        }
+      ]
+    },
+    {
+      "Text": "Основна одиниця життя?",
+      "Answers": [
+        {
+          "Text": "Клітина",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Орган",
+          "IsCorrect": false
+        },
+        {
+          "Text": "Тканина",
+          "IsCorrect": false
+        }
+      ]
+    },
+
+    {
+      "Text": "Які органи очищають кров?",
+      "Answers": [
+        {
+          "Text": "Нирки",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Печінка",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Легені",
+          "IsCorrect": false
+        }
+      ]
+    },
+    {
+      "Text": "Скільки кісток у дорослої людини?",
+      "Answers": [
+        {
+          "Text": "206",
+          "IsCorrect": true
+        },
+        {
+          "Text": "180",
+          "IsCorrect": false
+        },
+        {
+          "Text": "250",
+          "IsCorrect": false
+        }
+      ]
+    },
+    {
+      "Text": "Який орган відповідає за дихання?",
+      "Answers": [
+        {
+          "Text": "Легені",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Шлунок",
+          "IsCorrect": false
+        },
+        {
+          "Text": "Серце",
+          "IsCorrect": false
+        }
+      ]
+    },
+    {
+      "Text": "Яка система відповідає за рух?",
+      "Answers": [
+        {
+          "Text": "М'язова",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Травна",
+          "IsCorrect": false
+        },
+        {
+          "Text": "Дихальна",
+          "IsCorrect": false
+        }
+      ]
+    },
+    {
+      "Text": "Що є генетичним матеріалом?",
+      "Answers": [
+        {
+          "Text": "ДНК",
+          "IsCorrect": true
+        },
+        {
+          "Text": "РНК",
+          "IsCorrect": false
+        },
+        {
+          "Text": "Білок",
+          "IsCorrect": false
+        }
+      ]
+    },
+    {
+      "Text": "Які частини рослини поглинають воду?",
+      "Answers": [
+        {
+          "Text": "Корінь",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Стебло",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Листок",
+          "IsCorrect": false
+        }
+      ]
+    },
+    {
+      "Text": "Який орган відповідає за зір?",
+      "Answers": [
+        {
+          "Text": "Око",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Вухо",
+          "IsCorrect": false
+        },
+        {
+          "Text": "Ніс",
+          "IsCorrect": false
+        }
+      ]
+    },
+    {
+      "Text": "Процес утворення їжі у рослин?",
+      "Answers": [
+        {
+          "Text": "Фотосинтез",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Дихання",
+          "IsCorrect": false
+        },
+        {
+          "Text": "Травлення",
+          "IsCorrect": false
+        }
+      ]
+    },
+    {
+      "Text": "Який орган керує організмом?",
+      "Answers": [
+        {
+          "Text": "Мозок",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Печінка",
+          "IsCorrect": false
+        },
+        {
+          "Text": "Шлунок",
+          "IsCorrect": false
+        }
+      ]
+    },
+    {
+      "Text": "Який орган перекачує кров?",
+      "Answers": [
+        {
+          "Text": "Серце",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Мозок",
+          "IsCorrect": false
+        },
+        {
+          "Text": "Шлунок",
+          "IsCorrect": false
+        }
+      ]
+    },
+    {
+      "Text": "Що переносить кисень у крові?",
+      "Answers": [
+        {
+          "Text": "Гемоглобін",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Еритроцити",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Глюкоза",
+          "IsCorrect": false
+        }
+      ]
+    },
+    {
+      "Text": "Які органи входять у дихальну систему?",
+      "Answers": [
+        {
+          "Text": "Легені",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Трахея",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Шлунок",
+          "IsCorrect": false
+        }
+      ]
+    },
+    {
+      "Text": "Які системи є в організмі людини?",
+      "Answers": [
+        {
+          "Text": "Нервова",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Травна",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Кам'яна",
+          "IsCorrect": false
+        }
+      ]
+    },
+    {
+      "Text": "Які речовини потрібні для фотосинтезу?",
+      "Answers": [
+        {
+          "Text": "Вода",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Вуглекислий газ",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Кисень",
+          "IsCorrect": false
+        }
+      ]
+    },
+    {
+      "Text": "Які органи відносяться до нервової системи?",
+      "Answers": [
+        {
+          "Text": "Мозок",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Спинний мозок",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Печінка",
+          "IsCorrect": false
+        }
+      ]
+    },
+    {
+      "Text": "Що входить до складу крові?",
+      "Answers": [
+        {
+          "Text": "Плазма",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Еритроцити",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Кістки",
+          "IsCorrect": false
+        }
+      ]
+    },
+    {
+      "Text": "Які органи входять у травну систему?",
+      "Answers": [
+        {
+          "Text": "Шлунок",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Кишківник",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Легені",
+          "IsCorrect": false
+        }
+      ]
+    },
+    {
+      "Text": "Які органи є частиною імунної системи?",
+      "Answers": [
+        {
+          "Text": "Лімфатичні вузли",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Селезінка",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Серце",
+          "IsCorrect": false
+        }
+      ]
+    }
+  ]
+}

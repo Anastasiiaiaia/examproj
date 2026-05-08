@@ -1,0 +1,345 @@
+﻿{
+  "Name": "Geography",
+  "Questions": [
+    {
+      "Text": "Яка столиця Франції?",
+      "Answers": [
+        {
+          "Text": "Париж",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Ліон",
+          "IsCorrect": false
+        },
+        {
+          "Text": "Марсель",
+          "IsCorrect": false
+        }
+      ]
+    },
+    {
+      "Text": "Які країни входять до Європейського Союзу?",
+      "Answers": [
+        {
+          "Text": "Німеччина",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Франція",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Україна",
+          "IsCorrect": false
+        }
+      ]
+    },
+    {
+      "Text": "Найбільший океан?",
+      "Answers": [
+        {
+          "Text": "Тихий океан",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Атлантичний",
+          "IsCorrect": false
+        },
+        {
+          "Text": "Індійський",
+          "IsCorrect": false
+        }
+      ]
+    },
+    {
+      "Text": "Які материки існують?",
+      "Answers": [
+        {
+          "Text": "Європа",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Азія",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Місяць",
+          "IsCorrect": false
+        }
+      ]
+    },
+    {
+      "Text": "Скільки континентів на Землі?",
+      "Answers": [
+        {
+          "Text": "7",
+          "IsCorrect": true
+        },
+        {
+          "Text": "5",
+          "IsCorrect": false
+        },
+        {
+          "Text": "6",
+          "IsCorrect": false
+        }
+      ]
+    },
+    {
+      "Text": "Які країни мають вихід до Чорного моря?",
+      "Answers": [
+        {
+          "Text": "Україна",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Туреччина",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Норвегія",
+          "IsCorrect": false
+        }
+      ]
+    },
+    {
+      "Text": "Яка річка найдовша у світі?",
+      "Answers": [
+        {
+          "Text": "Ніл",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Амазонка",
+          "IsCorrect": false
+        },
+        {
+          "Text": "Дніпро",
+          "IsCorrect": false
+        }
+      ]
+    },
+    {
+      "Text": "Які країни є сусідами України?",
+      "Answers": [
+        {
+          "Text": "Польща",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Румунія",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Іспанія",
+          "IsCorrect": false
+        }
+      ]
+    },
+    {
+      "Text": "Найбільша країна у світі?",
+      "Answers": [
+        {
+          "Text": "Росія",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Канада",
+          "IsCorrect": false
+        },
+        {
+          "Text": "Китай",
+          "IsCorrect": false
+        }
+      ]
+    },
+    {
+      "Text": "Які океани є на Землі?",
+      "Answers": [
+        {
+          "Text": "Атлантичний",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Тихий",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Марсіанський",
+          "IsCorrect": false
+        }
+      ]
+    },
+    {
+      "Text": "Столиця Японії?",
+      "Answers": [
+        {
+          "Text": "Токіо",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Кіото",
+          "IsCorrect": false
+        },
+        {
+          "Text": "Осака",
+          "IsCorrect": false
+        }
+      ]
+    },
+    {
+      "Text": "Які країни знаходяться в Південній Америці?",
+      "Answers": [
+        {
+          "Text": "Бразилія",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Аргентина",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Франція",
+          "IsCorrect": false
+        }
+      ]
+    },
+    {
+      "Text": "Найвища гора світу?",
+      "Answers": [
+        {
+          "Text": "Еверест",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Кіліманджаро",
+          "IsCorrect": false
+        },
+        {
+          "Text": "Монблан",
+          "IsCorrect": false
+        }
+      ]
+    },
+    {
+      "Text": "Які моря є в Європі?",
+      "Answers": [
+        {
+          "Text": "Середземне море",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Чорне море",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Саргасове море",
+          "IsCorrect": false
+        }
+      ]
+    },
+    {
+      "Text": "Столиця Німеччини?",
+      "Answers": [
+        {
+          "Text": "Берлін",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Мюнхен",
+          "IsCorrect": false
+        },
+        {
+          "Text": "Гамбург",
+          "IsCorrect": false
+        }
+      ]
+    },
+    {
+      "Text": "Які країни входять до Скандинавії?",
+      "Answers": [
+        {
+          "Text": "Норвегія",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Швеція",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Італія",
+          "IsCorrect": false
+        }
+      ]
+    },
+    {
+      "Text": "Найбільший материк?",
+      "Answers": [
+        {
+          "Text": "Азія",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Європа",
+          "IsCorrect": false
+        },
+        {
+          "Text": "Африка",
+          "IsCorrect": false
+        }
+      ]
+    },
+    {
+      "Text": "Які країни входять до Північної Америки?",
+      "Answers": [
+        {
+          "Text": "США",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Канада",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Бразилія",
+          "IsCorrect": false
+        }
+      ]
+    },
+    {
+      "Text": "Столиця Італії?",
+      "Answers": [
+        {
+          "Text": "Рим",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Мілан",
+          "IsCorrect": false
+        },
+        {
+          "Text": "Венеція",
+          "IsCorrect": false
+        }
+      ]
+    },
+    {
+      "Text": "Які пустелі існують?",
+      "Answers": [
+        {
+          "Text": "Сахара",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Гобі",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Амазонка",
+          "IsCorrect": false
+        }
+      ]
+    }
+  ]
+}

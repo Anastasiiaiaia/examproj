@@ -1,0 +1,345 @@
+﻿{
+  "Name": "History",
+  "Questions": [
+    {
+      "Text": "Хто відкрив Америку?",
+      "Answers": [
+        {
+          "Text": "Христофор Колумб",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Васко да Гама",
+          "IsCorrect": false
+        },
+        {
+          "Text": "Магеллан",
+          "IsCorrect": false
+        }
+      ]
+    },
+    {
+      "Text": "Які держави брали участь у Першій світовій війні?",
+      "Answers": [
+        {
+          "Text": "Німеччина",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Франція",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Бразилія",
+          "IsCorrect": false
+        }
+      ]
+    },
+    {
+      "Text": "Коли почалася Друга світова війна?",
+      "Answers": [
+        {
+          "Text": "1939",
+          "IsCorrect": true
+        },
+        {
+          "Text": "1914",
+          "IsCorrect": false
+        },
+        {
+          "Text": "1945",
+          "IsCorrect": false
+        }
+      ]
+    },
+    {
+      "Text": "Які цивілізації існували в Стародавньому світі?",
+      "Answers": [
+        {
+          "Text": "Єгипетська",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Грецька",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Американська",
+          "IsCorrect": false
+        }
+      ]
+    },
+    {
+      "Text": "Яка країна була центром Римської імперії?",
+      "Answers": [
+        {
+          "Text": "Італія",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Греція",
+          "IsCorrect": false
+        },
+        {
+          "Text": "Єгипет",
+          "IsCorrect": false
+        }
+      ]
+    },
+    {
+      "Text": "Які країни входили до Антанти?",
+      "Answers": [
+        {
+          "Text": "Франція",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Велика Британія",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Німеччина",
+          "IsCorrect": false
+        }
+      ]
+    },
+    {
+      "Text": "Хто був першим президентом США?",
+      "Answers": [
+        {
+          "Text": "Джордж Вашингтон",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Авраам Лінкольн",
+          "IsCorrect": false
+        },
+        {
+          "Text": "Томас Джефферсон",
+          "IsCorrect": false
+        }
+      ]
+    },
+    {
+      "Text": "Які держави існували в середньовіччі?",
+      "Answers": [
+        {
+          "Text": "Франція",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Англія",
+          "IsCorrect": true
+        },
+        {
+          "Text": "США",
+          "IsCorrect": false
+        }
+      ]
+    },
+    {
+      "Text": "Коли відбулась Французька революція?",
+      "Answers": [
+        {
+          "Text": "1789",
+          "IsCorrect": true
+        },
+        {
+          "Text": "1812",
+          "IsCorrect": false
+        },
+        {
+          "Text": "1492",
+          "IsCorrect": false
+        }
+      ]
+    },
+    {
+      "Text": "Які імперії існували в історії?",
+      "Answers": [
+        {
+          "Text": "Османська",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Римська",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Канадська",
+          "IsCorrect": false
+        }
+      ]
+    },
+    {
+      "Text": "Хто був Наполеон?",
+      "Answers": [
+        {
+          "Text": "Імператор Франції",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Король Іспанії",
+          "IsCorrect": false
+        },
+        {
+          "Text": "Президент США",
+          "IsCorrect": false
+        }
+      ]
+    },
+    {
+      "Text": "Які події відбулися у 1917 році?",
+      "Answers": [
+        {
+          "Text": "Жовтнева революція",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Перша світова війна",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Відкриття Америки",
+          "IsCorrect": false
+        }
+      ]
+    },
+    {
+      "Text": "Коли впала Римська імперія?",
+      "Answers": [
+        {
+          "Text": "476 рік",
+          "IsCorrect": true
+        },
+        {
+          "Text": "1066 рік",
+          "IsCorrect": false
+        },
+        {
+          "Text": "1492 рік",
+          "IsCorrect": false
+        }
+      ]
+    },
+    {
+      "Text": "Які країни були союзниками у Другій світовій війні?",
+      "Answers": [
+        {
+          "Text": "СРСР",
+          "IsCorrect": true
+        },
+        {
+          "Text": "США",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Італія",
+          "IsCorrect": false
+        }
+      ]
+    },
+    {
+      "Text": "Хто був першим імператором Риму?",
+      "Answers": [
+        {
+          "Text": "Октавіан Август",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Юлій Цезар",
+          "IsCorrect": false
+        },
+        {
+          "Text": "Нерон",
+          "IsCorrect": false
+        }
+      ]
+    },
+    {
+      "Text": "Які держави існували в Стародавній Греції?",
+      "Answers": [
+        {
+          "Text": "Спарта",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Афіни",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Рим",
+          "IsCorrect": false
+        }
+      ]
+    },
+    {
+      "Text": "Коли відбулося відкриття Америки?",
+      "Answers": [
+        {
+          "Text": "1492",
+          "IsCorrect": true
+        },
+        {
+          "Text": "1588",
+          "IsCorrect": false
+        },
+        {
+          "Text": "1200",
+          "IsCorrect": false
+        }
+      ]
+    },
+    {
+      "Text": "Які імперії існували в Азії?",
+      "Answers": [
+        {
+          "Text": "Монгольська",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Османська",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Римська",
+          "IsCorrect": false
+        }
+      ]
+    },
+    {
+      "Text": "Хто був Адольф Гітлер?",
+      "Answers": [
+        {
+          "Text": "Лідер Німеччини",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Президент Франції",
+          "IsCorrect": false
+        },
+        {
+          "Text": "Король Англії",
+          "IsCorrect": false
+        }
+      ]
+    },
+    {
+      "Text": "Які події пов’язані з ХХ століттям?",
+      "Answers": [
+        {
+          "Text": "Перша світова війна",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Друга світова війна",
+          "IsCorrect": true
+        },
+        {
+          "Text": "Відкриття Америки",
+          "IsCorrect": false
+        }
+      ]
+    }
+  ]
+}
